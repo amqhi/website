@@ -7,6 +7,7 @@
 	import MonitorSmartphoneIcon from '@lucide/svelte/icons/monitor-smartphone';
 	import LinkIcon from '@lucide/svelte/icons/link';
 	import FeatherIcon from '@lucide/svelte/icons/feather';
+	import ChevronDownIcon from '@lucide/svelte/icons/chevron-down';
 
 	const i18n = useI18n();
 	const cards: { title: MessageId; body: MessageId; icon: typeof ZapIcon }[] = [
@@ -17,6 +18,18 @@
 		{ title: 'home.unifiedTitle', body: 'home.unifiedBody', icon: LinkIcon },
 		{ title: 'home.lightTitle', body: 'home.lightBody', icon: FeatherIcon }
 	];
+	const faqs: { q: MessageId; a: MessageId }[] = [
+		{ q: 'faq.what.q', a: 'faq.what.a' },
+		{ q: 'faq.platforms.q', a: 'faq.platforms.a' },
+		{ q: 'faq.order.q', a: 'faq.order.a' },
+		{ q: 'faq.hosting.q', a: 'faq.hosting.a' },
+		{ q: 'faq.storage.q', a: 'faq.storage.a' },
+		{ q: 'faq.data.q', a: 'faq.data.a' },
+		{ q: 'faq.customUi.q', a: 'faq.customUi.a' },
+		{ q: 'faq.contact.q', a: 'faq.contact.a' },
+		{ q: 'faq.undecided.q', a: 'faq.undecided.a' }
+	];
+	const contactEmail = 'support@amqhi.com';
 </script>
 
 <svelte:head>
@@ -44,6 +57,40 @@
 					<p class="mt-2 text-muted-foreground">{i18n.t(card.body)}</p>
 				</article>
 			{/each}
+		</div>
+	</section>
+	<section class="border-t px-6 py-20 lg:px-8">
+		<div class="mx-auto max-w-3xl">
+			<h2 class="text-center text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
+				{i18n.t('faq.title')}
+			</h2>
+			<div class="mt-10 divide-y rounded-lg border">
+				{#each faqs as faq (faq.q)}
+					<details class="group px-5 py-4">
+						<summary
+							class="flex cursor-pointer list-none items-start justify-between gap-4 rounded-sm text-left font-medium text-foreground marker:content-none focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden"
+						>
+							<span class="text-pretty break-keep">{i18n.t(faq.q)}</span>
+							<ChevronDownIcon
+								class="mt-0.5 size-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180"
+								aria-hidden="true"
+							/>
+						</summary>
+						<p class="mt-3 text-pretty break-keep text-muted-foreground">
+							{#if faq.a === 'faq.contact.a'}
+								{@const answer = i18n.t(faq.a)}
+								{@const emailIndex = answer.indexOf(contactEmail)}
+								{answer.slice(0, emailIndex)}<a
+									class="underline underline-offset-4 hover:text-foreground"
+									href="mailto:{contactEmail}">{contactEmail}</a
+								>{answer.slice(emailIndex + contactEmail.length)}
+							{:else}
+								{i18n.t(faq.a)}
+							{/if}
+						</p>
+					</details>
+				{/each}
+			</div>
 		</div>
 	</section>
 </main>

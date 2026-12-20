@@ -33,6 +33,34 @@ const messages = {
 		'home.unifiedBody': 'Data you create once can be used in any app.',
 		'home.lightTitle': 'Lightness',
 		'home.lightBody': 'The tool stays focused on its essence.',
+		'faq.title': 'Frequently asked questions',
+		'faq.what.q': 'What does Amqhi do?',
+		'faq.what.a':
+			'Amqhi provides lightweight, fast utilities. Self-hosting is available, and it supports every major platform. Features including sync live in the core, so you can implement only the UI you want and build a custom app.',
+		'faq.platforms.q': 'Which platforms are supported?',
+		'faq.platforms.a': 'Windows, macOS, Linux, Android, and iOS.',
+		'faq.order.q': 'What is the development order for apps and platforms?',
+		'faq.order.a':
+			'Cloud, Notes, Photos, and Music will be developed first for Android and Linux. While the Linux versions are being built, a Qt edition will also be provided so Windows and Mac users can use those builds. The order after that will be decided later.',
+		'faq.hosting.q': 'Is self-hosting the only option?',
+		'faq.hosting.a':
+			'Self-hosting is available, and cloud hosting like a typical service will also be available. Cloud hosting is planned for later.',
+		'faq.storage.q': 'Where is data stored?',
+		'faq.storage.a':
+			'On the server (self-hosting, or cloud hosting), and in the SQLite database and filesystem inside the app.',
+		'faq.data.q': 'How is data connected across apps?',
+		'faq.data.a':
+			'Data you create once can be used in other apps, and each app shows it in the form that fits that app. For example, a note from Notes appears as a Markdown file in Cloud, a folder in Cloud appears as an album in Photos, and as a playlist in Music.',
+		'faq.customUi.q':
+			'How can users build apps with a custom UI, and how will Skeuomorphism, Flat, and Glass be provided?',
+		'faq.customUi.a':
+			'All logic except the UI is written once and kept separate. For each design paradigm, only the UI needs to be implemented on top of this core.',
+		'faq.contact.q': 'Where can I send inquiries?',
+		'faq.contact.a': 'support@amqhi.com',
+		'faq.undecided.q':
+			'What about pricing, privacy, terms, and other details that are not public yet?',
+		'faq.undecided.a':
+			'These have not been decided yet. They will be written when the first official release is ready.',
 		'footer.tagline': 'Back to the Basics.',
 		'footer.legal': 'Legal',
 		'footer.privacy': 'Privacy',
@@ -116,6 +144,33 @@ const messages = {
 		'home.unifiedBody': '한 번 만든 데이터는 어느 앱에서나 사용할 수 있습니다.',
 		'home.lightTitle': '가벼움',
 		'home.lightBody': '도구는 본질에 집중합니다.',
+		'faq.title': '자주 묻는 질문',
+		'faq.what.q': 'Amqhi는 어떤 일을 하나요?',
+		'faq.what.a':
+			'가볍고 빠른 유틸리티를 제공합니다. 셀프 호스팅이 가능하고, 크로스 플랫폼을 지원합니다. 동기화를 비롯한 기능은 코어에 들어 있고, 사용자는 원하는 UI만 구현해 커스텀 앱을 만들 수 있습니다.',
+		'faq.platforms.q': '어떤 플랫폼을 지원하나요?',
+		'faq.platforms.a': 'Windows, macOS, Linux, Android, iOS입니다.',
+		'faq.order.q': '앱 및 플랫폼의 개발 순서는?',
+		'faq.order.a':
+			'Cloud, Notes, Photos, Music을 Android와 Linux용으로 먼저 개발합니다. Linux용을 개발하는 과정에서 Windows와 Mac 사용자도 쓸 수 있는 빌드를 지원할 예정이며, 이름은 Qt edition입니다. 그 이후 개발 순서는 추후 결정합니다.',
+		'faq.hosting.q': '셀프 호스팅만 가능한가요?',
+		'faq.hosting.a':
+			'셀프 호스팅도 가능하고, 일반 서비스처럼 클라우드 호스팅도 가능합니다. 클라우드 호스팅은 나중에 제공할 예정입니다.',
+		'faq.storage.q': '데이터는 어디에 저장되나요?',
+		'faq.storage.a':
+			'서버(셀프 호스팅, 혹은 클라우드 호스팅)와, 앱 안의 SQLite 데이터베이스 및 파일 시스템에 저장됩니다.',
+		'faq.data.q': '앱끼리 데이터는 어떻게 연결되나요?',
+		'faq.data.a':
+			'한 번 만든 데이터는 다른 앱에서 쓸 수 있고, 각 앱에 맞는 모습으로 보입니다. 예를 들어 메모장의 메모는 클라우드 앱에서 마크다운 파일로, 클라우드 앱의 폴더는 사진첩에서는 앨범으로, 음악앱에서는 플레이리스트로 보입니다.',
+		'faq.customUi.q':
+			'어떻게 사용자가 커스텀 UI로 앱을 만들 수 있으며, 어떻게 Skeuomorphism, Flat, Glass 이렇게 세 가지 디자인을 제공하겠다는 건가요?',
+		'faq.customUi.a':
+			'UI를 제외한 모든 로직은 한 번 작성해서 분리해 두고, 각 디자인 패러다임별로 이 코어를 활용해서 UI만 구현하면 되는 구조이기 때문입니다.',
+		'faq.contact.q': '문의는 어디로 하나요?',
+		'faq.contact.a': 'support@amqhi.com입니다.',
+		'faq.undecided.q': '요금, 개인정보, 약관처럼 아직 공개되지 않은 내용은 어떻게 되나요?',
+		'faq.undecided.a':
+			'아직 결정되지 않았으며, 첫 버전 정식 릴리즈가 준비됐을 때 작성할 예정입니다.',
 		'footer.tagline': '다시 기본으로.',
 		'footer.legal': '법적 고지',
 		'footer.privacy': '개인정보',
