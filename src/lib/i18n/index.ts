@@ -33,6 +33,9 @@ const messages = {
 		'home.unifiedBody': 'Data you create once can be used in any app.',
 		'home.lightTitle': 'Lightness',
 		'home.lightBody': 'The tool stays focused on its essence.',
+		'waitlist.notice':
+			'The waitlist collects email addresses. They will only be used to share development progress and the first version release, and collected emails will be discarded after the first version is released.',
+		'waitlist.button': 'Join the waitlist',
 		'faq.title': 'Frequently asked questions',
 		'faq.what.q': 'What does Amqhi do?',
 		'faq.what.a':
@@ -144,6 +147,9 @@ const messages = {
 		'home.unifiedBody': '한 번 만든 데이터는 어느 앱에서나 사용할 수 있습니다.',
 		'home.lightTitle': '가벼움',
 		'home.lightBody': '도구는 본질에 집중합니다.',
+		'waitlist.notice':
+			'웨이트리스트에서는 이메일이 수집됩니다. 개발 진행 상황과 첫 버전 출시 소식만 보내 드리며, 첫 버전 출시 이후에는 수집한 이메일을 폐기합니다.',
+		'waitlist.button': '웨이트리스트 참여',
 		'faq.title': '자주 묻는 질문',
 		'faq.what.q': 'Amqhi는 어떤 일을 하나요?',
 		'faq.what.a':

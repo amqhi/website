@@ -1,5 +1,6 @@
 <script lang="ts">
 	import NavigationMenu from '$lib/components/ui/NavigationMenu.svelte';
+	import { Button } from '$lib/components/ui/button';
 	import { useI18n, type MessageId } from '$lib/i18n';
 	import ZapIcon from '@lucide/svelte/icons/zap';
 	import PaletteIcon from '@lucide/svelte/icons/palette';
@@ -30,6 +31,8 @@
 		{ q: 'faq.undecided.q', a: 'faq.undecided.a' }
 	];
 	const contactEmail = 'support@amqhi.com';
+	const waitlistUrl =
+		'https://docs.google.com/forms/d/e/1FAIpQLSftlEaQ8gCPI5VZNmxACZyT-4BGp4Lrg6x38ll-6zZUk4ykRQ/viewform?usp=publish-editor';
 </script>
 
 <svelte:head>
@@ -45,6 +48,12 @@
 				</h1>
 				<p class="mt-8 text-lg font-medium text-pretty text-muted-foreground sm:text-xl/8">
 					{i18n.t('home.heroBody')}
+				</p>
+				<Button href={waitlistUrl} target="_blank" rel="noopener noreferrer" class="mt-6">
+					{i18n.t('waitlist.button')}
+				</Button>
+				<p class="mt-8 text-sm text-pretty break-keep text-muted-foreground">
+					{i18n.t('waitlist.notice')}
 				</p>
 			</div>
 		</div>
