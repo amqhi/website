@@ -56,15 +56,15 @@
 			<a href="https://github.com/amqhi" target="_blank" class="opacity-100 hover:opacity-80">
 				<FontAwesomeIcon icon={faGithub}/>
 			</a>
-			<div class="opacity-50">
+			<a href="https://x.com/AmqhiHQ" target="_blank" class="opacity-100 hover:opacity-80">
 				<FontAwesomeIcon icon={faXTwitter}/>
-			</div>
-			<div class="opacity-50">
+			</a>
+			<a href="https://www.youtube.com/@Amqhi" target="_blank" class="opacity-100 hover:opacity-80">
 				<FontAwesomeIcon icon={faYoutube}/>
-			</div>
-			<div class="opacity-50">
+			</a>
+			<a href="https://www.reddit.com/user/Amqhi/" target="_blank" class="opacity-100 hover:opacity-80">
 				<FontAwesomeIcon icon={faReddit}/>
-			</div>
+			</a>
 		</div>
 
 
