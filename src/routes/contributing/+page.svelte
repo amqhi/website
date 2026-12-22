@@ -33,14 +33,11 @@
 	];
 </script>
 
-{#snippet split(id: MessageId, part: string)}
+{#snippet withEmail(id: MessageId)}
 	{@const text = i18n.t(id)}
-	{@const index = text.indexOf(part)}
-	{text.slice(0, index)}{#if part === contactEmail}<a class={linkClass} href="mailto:{contactEmail}"
-			>{contactEmail}</a
-		>{:else}<a class={linkClass} href={resolve('/code-of-conduct')}>{part}</a>{/if}{text.slice(
-		index + part.length
-	)}
+	{@const index = text.indexOf(contactEmail)}
+	{text.slice(0, index)}<a class={linkClass} href="mailto:{contactEmail}">{contactEmail}</a
+	>{text.slice(index + contactEmail.length)}
 {/snippet}
 
 <main class="px-6 pt-14 lg:px-8">
@@ -53,7 +50,7 @@
 		<h2 class="mt-12 text-2xl font-semibold tracking-tight text-foreground">
 			{i18n.t('contributing.security.title')}
 		</h2>
-		<p class="mt-4">{@render split('contributing.security.body', contactEmail)}</p>
+		<p class="mt-4">{@render withEmail('contributing.security.body')}</p>
 
 		<h2 class="mt-12 text-2xl font-semibold tracking-tight text-foreground">
 			{i18n.t('contributing.translation.title')}
@@ -64,11 +61,8 @@
 			{i18n.t('contributing.pr.title')}
 		</h2>
 
-		<h3 class="mt-8 text-lg font-semibold text-foreground">
-			{i18n.t('contributing.conduct.title')}
-		</h3>
-		<p class="mt-3">
-			{@render split('contributing.conduct.body', i18n.t('page.codeOfConduct'))}
+		<p class="mt-8">
+			<a class={linkClass} href={resolve('/code-of-conduct')}>{i18n.t('contributing.conduct')}</a>
 		</p>
 
 		{#each prSections as section (section.title)}
