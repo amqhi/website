@@ -15,7 +15,7 @@
 	<div>
 
 	</div>
-	<div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+	<div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-8 text-sm">
 		<div class="col-span-2 md:col-span-1">
 			<div class="flex items-center gap-2 font-bold mb-4">
 				<img src="/logo512.png" alt="Amqhi Logo" class="w-7 h-7" />
@@ -36,10 +36,10 @@
 			<span class="font-semibold">{i18n.t('nav.servers')}</span>
 			<a href={resolve("/server")} class="text-slate-500 hover:text-blue-500">{i18n.t('server.app.title')}</a>
 		</div>
-		<div class="col-span-2 flex flex-col gap-3 md:col-span-1">
 		<div class="flex flex-col gap-3">
 			<span class="font-semibold">{i18n.t('footer.community')}</span>
 			<a href={resolve("/code-of-conduct")} class="text-slate-500 hover:text-blue-400">{i18n.t('footer.codeOfConduct')}</a>
+			<a href={resolve("/contributing")} class="text-slate-500 hover:text-blue-400">{i18n.t('footer.contributing')}</a>
 		</div>
 		<div class="flex flex-col gap-3">
 			<span class="font-semibold">{i18n.t('footer.legal')}</span>

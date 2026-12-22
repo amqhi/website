@@ -72,12 +72,14 @@ const messages = {
 		'footer.contact': 'Contact',
 		'footer.community': 'Community',
 		'footer.codeOfConduct': 'Code of Conduct',
+		'footer.contributing': 'Contributing',
 		'page.pricing': 'Pricing',
 		'page.privacy': 'Privacy',
 		'page.terms': 'Terms',
 		'page.imprint': 'Imprint',
 		'page.contact': 'Contact',
 		'page.codeOfConduct': 'Code of Conduct',
+		'page.contributing': 'Contributing Guidelines',
 		'coc.respectful.title': 'Be respectful',
 		'coc.respectful.body': 'Treat all contributors with respect.',
 		'coc.professional.title': 'Stay professional',
@@ -86,6 +88,44 @@ const messages = {
 		'coc.efforts.title': "Respect contributors' efforts",
 		'coc.efforts.body':
 			"Everyone who contributes to this project is generously giving their time. Even if you disagree with someone's code or approach, do not mock, insult, or belittle them.",
+		'contributing.intro': 'Thanks for your interest in improving our projects!',
+		'contributing.security.title': 'Security',
+		'contributing.security.body':
+			'Do not publicly disclose security vulnerabilities. Report them privately to support@amqhi.com.',
+		'contributing.translation.title': 'Translation Support',
+		'contributing.translation.body':
+			"When contributing translations, follow each project's format.",
+		'contributing.pr.title': 'Submitting Pull Requests',
+		'contributing.conduct.title': 'Conduct',
+		'contributing.conduct.body': 'Please read our Code of Conduct.',
+		'contributing.before.title': 'Before Submitting',
+		'contributing.test.title': 'Test before submitting',
+		'contributing.test.body': 'Test your changes thoroughly before opening a pull request.',
+		'contributing.minimal.title': 'Minimal changes',
+		'contributing.minimal.body':
+			'Make only the changes necessary to solve the problem. Avoid unrelated refactoring or modifications.',
+		'contributing.commits.title': 'Commit messages',
+		'contributing.commits.body':
+			'Use clear and descriptive commit messages. Follow the existing commit message conventions.',
+		'contributing.ai.title': 'AI Usage',
+		'contributing.ownCode.title': 'Own your code',
+		'contributing.ownCode.body':
+			'You are welcome to use AI tools, but always read, understand, and test the generated code before submitting it.',
+		'contributing.ownWriting.title': 'Write your own PR titles and descriptions',
+		'contributing.ownWriting.body':
+			'Use AI for proofreading and translating your own thoughts, not for deciding what to write. PR titles and descriptions should reflect your own understanding of the changes.',
+		'contributing.ownDecisions.title': 'Make your own decisions',
+		'contributing.ownDecisions.body':
+			'Use AI for recommendations, not decisions. Consider its suggestions, but make the final decisions yourself.',
+		'contributing.dev.title': 'Development Guidelines',
+		'contributing.abstraction.title': 'On-demand abstraction',
+		'contributing.abstraction.body':
+			'Avoid premature abstractions. Introduce abstractions when they become necessary.',
+		'contributing.focused.title': 'Focused pull requests',
+		'contributing.focused.body': 'Keep pull requests focused on a specific issue or improvement.',
+		'contributing.compat.title': 'Backward compatibility',
+		'contributing.compat.body':
+			'Maintain compatibility with existing APIs and avoid breaking changes unless explicitly discussed and agreed upon. Consider the impact on existing clients and database schemas.',
 		comingSoon: 'Coming soon...',
 		alphaDownload: 'Alpha release download',
 		'link.sourceTitle': 'Source code',
@@ -196,6 +236,7 @@ const messages = {
 		'footer.contact': '문의',
 		'footer.community': '커뮤니티',
 		'footer.codeOfConduct': '기여 행동 강령',
+		'footer.contributing': '기여 가이드라인',
 		'page.pricing': '요금',
 		'page.privacy': '개인정보',
 		'page.terms': '이용약관',
@@ -211,6 +252,43 @@ const messages = {
 		'coc.efforts.title': '기여자의 노력 존중하기',
 		'coc.efforts.body':
 			'이 프로젝트에 기여하는 모든 분은 기꺼이 자신의 시간을 내어 주고 있습니다. 누군가의 코드나 접근 방식에 동의하지 않더라도 조롱하거나, 모욕하거나, 깎아내리지 마세요.',
+		'contributing.intro': '저희 프로젝트 개선에 관심을 가져 주셔서 감사합니다!',
+		'contributing.security.title': '보안',
+		'contributing.security.body':
+			'보안 취약점을 공개적으로 알리지 마세요. support@amqhi.com으로 비공개로 제보해 주세요.',
+		'contributing.translation.title': '번역 지원',
+		'contributing.translation.body': '번역에 기여할 때는 각 프로젝트의 형식에 맞게 번역해 주세요.',
+		'contributing.pr.title': '풀 리퀘스트 제출',
+		'contributing.conduct.title': '행동 강령',
+		'contributing.conduct.body': '행동 강령을 읽어 주세요.',
+		'contributing.before.title': '제출 전 확인 사항',
+		'contributing.test.title': '제출 전 테스트',
+		'contributing.test.body': '풀 리퀘스트를 열기 전에 변경 사항을 충분히 테스트해 주세요.',
+		'contributing.minimal.title': '최소한의 변경',
+		'contributing.minimal.body':
+			'문제 해결에 꼭 필요한 부분만 변경해 주세요. 관련 없는 리팩터링이나 수정은 피해 주세요.',
+		'contributing.commits.title': '커밋 메시지',
+		'contributing.commits.body':
+			'명확하고 내용을 잘 설명하는 커밋 메시지를 작성해 주세요. 기존 커밋 메시지 규칙을 따라 주세요.',
+		'contributing.ai.title': 'AI 사용',
+		'contributing.ownCode.title': '코드에 책임지기',
+		'contributing.ownCode.body':
+			'AI 도구를 사용해도 좋지만, 생성된 코드는 반드시 직접 읽고, 이해하고, 테스트한 뒤 제출해 주세요.',
+		'contributing.ownWriting.title': 'PR 제목과 설명은 직접 쓰기',
+		'contributing.ownWriting.body':
+			'AI는 무엇을 쓸지 정하는 데가 아니라, 자신의 생각을 교정하고 번역하는 데 사용해 주세요. PR 제목과 설명에는 변경 사항에 대한 본인의 이해가 담겨야 합니다.',
+		'contributing.ownDecisions.title': '결정은 직접 내리기',
+		'contributing.ownDecisions.body':
+			'AI는 결정이 아니라 추천을 받는 데 사용해 주세요. 제안은 참고하되, 최종 결정은 직접 내려 주세요.',
+		'contributing.dev.title': '개발 가이드라인',
+		'contributing.abstraction.title': '필요할 때 추상화하기',
+		'contributing.abstraction.body':
+			'섣부른 추상화는 피해 주세요. 추상화는 필요해졌을 때 도입해 주세요.',
+		'contributing.focused.title': '집중된 풀 리퀘스트',
+		'contributing.focused.body': '풀 리퀘스트는 하나의 이슈나 개선 사항에 집중해 주세요.',
+		'contributing.compat.title': '하위 호환성',
+		'contributing.compat.body':
+			'기존 API와의 호환성을 유지하고, 명시적으로 논의하고 합의하지 않았다면 호환성을 깨는 변경은 피해 주세요. 기존 클라이언트와 데이터베이스 스키마에 미치는 영향을 고려해 주세요.',
 		comingSoon: '준비중...',
 		alphaDownload: '알파 릴리즈 다운로드',
 		'link.sourceTitle': '소스 코드',
