@@ -37,6 +37,11 @@
 			<a href={resolve("/server")} class="text-slate-500 hover:text-blue-500">{i18n.t('server.app.title')}</a>
 		</div>
 		<div class="col-span-2 flex flex-col gap-3 md:col-span-1">
+		<div class="flex flex-col gap-3">
+			<span class="font-semibold">{i18n.t('footer.community')}</span>
+			<a href={resolve("/code-of-conduct")} class="text-slate-500 hover:text-blue-400">{i18n.t('footer.codeOfConduct')}</a>
+		</div>
+		<div class="flex flex-col gap-3">
 			<span class="font-semibold">{i18n.t('footer.legal')}</span>
 			<a href={resolve("/privacy")} class="text-slate-500 hover:text-blue-400">{i18n.t('footer.privacy')}</a>
 			<a href={resolve("/terms")} class="text-slate-500 hover:text-blue-400">{i18n.t('footer.terms')}</a>
